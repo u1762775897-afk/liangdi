@@ -1,1 +1,121 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=./"><link rel="canonical" href="./"><title>招聘检索 · 招聘库</title></head><body><p>招聘库已合并，<a href="./">返回唯一入口</a>。</p><script>location.replace("./");</script></body></html>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#142b41">
+<meta name="description" content="广东＋浙江音乐教师招聘，每日新增、可报名、截止时间与岗位资格一页速览。">
+<title>广东＋浙江音乐教师招聘雷达｜每日新增</title>
+<style>
+:root{--bg:#f5f7fa;--ink:#193348;--muted:#63798a;--line:#dfe7ef;--deep:#193b57;--blue:#27628b;--ok:#176c58;--warn:#995f14}
+*{box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);font-size:13px;line-height:1.4;margin:0}
+a{color:var(--blue);text-decoration:none}button{font:inherit;cursor:pointer}
+main{max-width:720px;margin:0 auto;padding:13px 12px 92px}
+header{display:flex;justify-content:space-between;gap:10px;align-items:start;margin:3px 0 12px}
+h1{font-size:19px;line-height:1.24;margin:0 0 4px;letter-spacing:-.35px}
+.sub{color:var(--muted);font-size:11px}
+.date{font-size:10px;color:var(--blue);background:#e7f0f7;padding:6px 8px;border-radius:7px;white-space:nowrap;font-weight:750}
+.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:10px}
+.count{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 10px}
+.count strong{display:block;font-size:24px;line-height:1.06;font-weight:850;font-variant-numeric:tabular-nums}
+.count span{display:block;color:var(--muted);font-size:10px;margin-top:5px}
+.count.active{background:#eaf2f8;border-color:#c6d9e8}
+.tools{display:flex;gap:5px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:5px;margin-bottom:11px}
+.tools button{flex:1;background:#fff;border:0;border-radius:7px;padding:8px 4px;color:#567288;font-size:12px;font-weight:750}
+.tools button.on{background:var(--deep);color:#fff}
+.titleline{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:14px 1px 8px}
+.titleline h2{font-size:14px;margin:0;font-weight:850}
+.titleline small{font-size:10px;color:var(--muted)}
+.card{background:white;border:1px solid var(--line);border-left:3px solid #4483af;border-radius:10px;padding:10px 11px;margin:6px 0}
+.card.continue{border-left-color:#b98935}.card.watch{border-left-color:#aebbc7}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:7px}
+.jobtitle{font-size:13px;font-weight:820;line-height:1.35}
+.deadline{color:#a52c3d;font-size:11px;font-weight:850;white-space:nowrap;flex-shrink:0}
+.meta{display:flex;gap:5px 7px;flex-wrap:wrap;margin:4px 0 5px;color:#5d7587;font-size:10px}
+.point{font-size:11px;color:#5b6c7b;line-height:1.38}
+.point b{color:#8c5f19}
+.actions{display:flex;gap:6px;align-items:center;justify-content:space-between;margin-top:8px}
+.actions a{display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:780;border:1px solid #d9e5ed;border-radius:7px;padding:7px 10px;min-height:34px}
+.actions a.primary{background:var(--deep);border-color:var(--deep);color:#fff}
+.card details{margin-top:7px;font-size:11px;color:#62788a}
+.card details summary{color:#3a6787;font-weight:700;cursor:pointer}
+.card details p{margin:5px 0}
+.fold{border:1px solid var(--line);border-radius:10px;background:#fff;margin-top:11px;overflow:hidden}
+.fold>summary{cursor:pointer;padding:11px 12px;font-weight:800;color:#31516c}
+.fold .inside{padding:3px 9px 9px;border-top:1px solid var(--line)}
+.fold .card{margin-top:7px}
+.fold.sources .inside{display:grid;gap:1px}
+.source{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:8px 4px;border-bottom:1px solid #edf0f3;font-size:11px}
+.source span{color:#8796a1}
+.note{color:#6d7e8d;font-size:10px;padding:9px 2px;line-height:1.5}
+.empty{font-size:12px;color:#698092;background:white;padding:12px;border:1px solid var(--line);border-radius:8px}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:7px 12px calc(8px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:8px;z-index:5}
+.bottom a{color:#315771;background:#f1f5f8;border-radius:7px;padding:7px 11px;font-weight:800;font-size:11px}
+@media (min-width:800px){main{padding-top:23px}.card{padding:12px 15px}.jobtitle{font-size:14px}}
+@media (max-width:365px){main{padding:10px 8px 85px}h1{font-size:18px}.count{padding:8px 7px}.count strong{font-size:21px}.jobtitle{font-size:12px}.deadline{font-size:10px}.tools button{font-size:11px}.actions a{padding:6px 8px}}
+</style>
+</head><body>
+<main>
+<header><div><h1>广东＋浙江 · 音乐教师招聘</h1><div class="sub">只看新增、编制、截止日期和报名入口</div></div><div class="date" id="asof">核查中</div></header>
+<div class="counts"><div class="count"><strong id="countToday">—</strong><span>今天新发且资格已核</span></div><div class="count active"><strong id="countNew">—</strong><span>本轮新发现的音乐岗</span></div><div class="count"><strong id="countOpen">—</strong><span>重点在报名</span></div></div>
+<nav class="tools" aria-label="查看岗位"><button class="on" data-view="daily">每日新增</button><button data-view="apply">报名中</button><button data-view="watch">待核岗位</button></nav>
+<div id="status" class="note">正在载入本轮记录。</div>
+<div id="results" aria-live="polite"></div>
+<details class="fold sources"><summary>今天查了哪些招聘平台？（展开）</summary><div class="inside" id="sources"></div></details>
+<p class="note">只展示已核实到音乐学科的岗位线索；报名资格以教育局或学校审核为准。本站是人工核验快照，不会自动抓取或代替报名。已截止职位默认下架；平台“更新日”不算新发布。</p>
+</main>
+<div class="bottom"><a href="./">职业规划入口</a><a href="./sources.html">完整招聘来源库</a></div>
+<script src="./jobs.js?v=20261130gd-zj"></script>
+<script>
+(function(){
+"use strict";
+const DB=window.CAREER_SCAN||{jobs:[]},DAY=DB.dailyRadar||{},JOBS=DB.jobs||[];
+const get=id=>document.getElementById(id);
+const byID=id=>JOBS.find(j=>j.id===id);
+const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=x=>/^(https?:\/\/|mailto:)/i.test(x||"")?x:"#";
+const today=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date()).replaceAll("/","-");
+const current=DAY.asOf===today;
+const dt=x=>x?x.slice(5,10).replace("-","/"):"待公布";
+const deadline=j=>j.deadlineDate||((j.deadline||"").match(/^\d{4}-\d{2}-\d{2}/)||[])[0]||"";
+const dtime=j=>j.deadline&&j.deadline.match(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/)?j.deadline.slice(11,16):"";
+const overdue=j=>{let s=deadline(j);return s?new Date(s+"T"+(dtime(j)||"23:59")+":00+08:00").getTime()<Date.now():false};
+const valid=ids=>(ids||[]).map(byID).filter(Boolean).filter(j=>!overdue(j));
+let mode="daily";
+function renderCard(j,category){
+ const btn=safeUrl(j.applicationUrl||j.url),origin=safeUrl(j.url||j.applicationUrl);
+ let msg=j.radarUrgency||(/待核|不符/.test(j.fit||"")?"报名资格待核："+(j.fit||""):"资格以公告为准");
+ if(j.id.includes("quzhou"))msg="资格待核：2027届认定／留服认证；12月13日笔试可能与行程冲突";
+ if(j.id.includes("shaozhou"))msg="资格待核：境外毕业时间及主修声乐证明；12月13日考试可能冲突";
+ if(j.id.includes("suat"))msg="仅意向登记，还不是正式报名";
+ return '<article class="card '+esc(category)+'"><div class="card-top"><div class="jobtitle">'+esc(j.title)+'</div><span class="deadline">'+(deadline(j)?'截止 '+dt(deadline(j))+' '+esc(dtime(j)):"截止待公布")+'</span></div>'+
+ '<div class="meta"><span>'+esc(j.org)+'</span><span>'+esc(j.city||"")+'</span><span>'+esc(j.nature||"性质待核")+'</span><span>'+esc(j.pay||"薪资未公开")+'</span></div>'+
+ '<div class="point"><b>注意：</b>'+esc(msg)+'</div>'+
+ '<div class="actions"><a class="primary" href="'+esc(btn)+'" target="_blank" rel="noopener noreferrer">'+(category==="watch"?"查看意向登记":"前往报名")+'</a><a href="'+esc(origin)+'" target="_blank" rel="noopener noreferrer">公告／岗位要求</a></div>'+
+ '<details><summary>展开学历、岗位要求</summary><p>'+esc(j.fitNote||"以招聘公告为准")+'</p><p>原始公告 '+esc(j.post||"待核")+' · '+esc(j.experience||"学历资格见原文")+'</p></details></article>'
+}
+function section(title,subtitle,items,category){
+ return '<div class="titleline"><h2>'+esc(title)+' · '+items.length+'</h2><small>'+esc(subtitle)+'</small></div>'+(items.length?items.map(j=>renderCard(j,category)).join(""):'<div class="empty">这一类暂无已确认的音乐岗位。</div>');
+}
+function render(){
+ const fresh=valid(DAY.newIds),cont=valid(DAY.stillOpenIds),watch=valid(DAY.watchIds);
+ const qualifiedToday=JOBS.filter(j=>j.type==="teacher"&&j.musicConfirmed&&j.post===today&&/可以直接报考|资格已核准/.test(j.fit||"")).length;
+ get("asof").textContent=(DAY.asOf||DB.verifiedAsOf||"未知")+" 核验";
+ get("countToday").textContent=current?String(qualifiedToday):"—";
+ get("countNew").textContent=fresh.length;
+ get("countOpen").textContent=fresh.length+cont.length;
+ get("status").textContent=current?"11月30日没有核实到你今天可以直接报考的新发编制音乐岗位；本轮新找到的岗位见下，先核实学历资格再报名。":"这是 "+(DAY.asOf||"此前")+" 的快照，不代表今天已经重新扫描。";
+ document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("on",b.dataset.view===mode));
+ let html="";
+ if(mode==="daily"){
+ html=section("本轮新发现","公告首发≠今天",fresh,"new");
+ html+='<details class="fold"><summary>仍在报名的旧公告 · '+cont.length+'条（展开）</summary><div class="inside">'+(cont.length?cont.map(j=>renderCard(j,"continue")).join(""):'<p class="empty">暂无</p>')+'</div></details>';
+ }else if(mode==="apply") html=section("仍可进入报名系统","含资格待核岗位",fresh.concat(cont),"continue");
+ else html=section("只收意向／暂未开报","非正式报名",watch,"watch");
+ get("results").innerHTML=html;
+}
+for(const b of document.querySelectorAll("[data-view]"))b.addEventListener("click",()=>{mode=b.dataset.view;render()});
+get("sources").innerHTML=(DAY.sourcesChecked||[]).map(s=>'<a class="source" href="'+esc(safeUrl(s[1]))+'" target="_blank" rel="noopener noreferrer"><b>'+esc(s[0])+'</b><span>原站 ↗</span></a>').join("")||'<p class="empty">未记录本轮来源。</p>';
+render();
+})();
+</script>
+</body></html>
